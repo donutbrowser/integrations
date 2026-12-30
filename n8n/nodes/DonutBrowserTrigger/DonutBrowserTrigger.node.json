@@ -1,0 +1,10 @@
+{
+	"node": "n8n-nodes-donutbrowser.donutBrowserTrigger",
+	"nodeVersion": "1.0",
+	"codexVersion": "1.0",
+	"categories": ["Development", "Productivity"],
+	"resources": {
+		"credentialDocumentation": [{ "url": "https://donutbrowser.com/docs/agent-integrations/" }],
+		"primaryDocumentation": [{ "url": "https://donutbrowser.com/integrations/n8n/" }]
+	}
+}

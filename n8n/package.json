@@ -1,0 +1,62 @@
+{
+  "name": "n8n-nodes-donutbrowser",
+  "version": "0.1.0",
+  "description": "n8n nodes for Donut Browser, an open source anti-detect browser: launch profiles that are signed in to your sites, give them tasks, and start a workflow when a routine ends",
+  "license": "MIT",
+  "homepage": "https://donutbrowser.com/integrations/n8n/",
+  "keywords": [
+    "n8n-community-node-package",
+    "donut-browser",
+    "anti-detect-browser",
+    "browser-automation",
+    "browser-profiles",
+    "browser-fingerprint",
+    "multi-account",
+    "ai-agent",
+    "n8n"
+  ],
+  "author": {
+    "name": "Donut Browser",
+    "email": "contact@donutbrowser.com",
+    "url": "https://donutbrowser.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/donutbrowser/integrations.git",
+    "directory": "n8n"
+  },
+  "bugs": "https://github.com/donutbrowser/integrations/issues",
+  "scripts": {
+    "build": "n8n-node build",
+    "dev": "n8n-node dev",
+    "lint": "n8n-node lint",
+    "release": "n8n-node release",
+    "prepublishOnly": "n8n-node prerelease",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "files": [
+    "dist"
+  ],
+  "n8n": {
+    "n8nNodesApiVersion": 1,
+    "strict": true,
+    "credentials": [
+      "dist/credentials/DonutBrowserApi.credentials.js",
+      "dist/credentials/DonutBrowserWebhookApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/DonutBrowser/DonutBrowser.node.js",
+      "dist/nodes/DonutBrowserTrigger/DonutBrowserTrigger.node.js"
+    ]
+  },
+  "devDependencies": {
+    "@n8n/node-cli": "1.7.4",
+    "@types/node": "^22.0.0",
+    "eslint": "9.32.0",
+    "prettier": "3.6.2",
+    "typescript": "5.9.2"
+  },
+  "peerDependencies": {
+    "n8n-workflow": "*"
+  }
+}
