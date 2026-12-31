@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "Copy Session to Donut Browser"
+  },
+  "description": {
+    "message": "Copy your session on a site, with its cookies and saved data, into a Donut Browser profile on this computer."
+  },
+  "connectTitle": {
+    "message": "Connect to Donut Browser"
+  },
+  "connectHow": {
+    "message": "In Donut Browser, open Integrations, then Local API. Turn on “Enable local API server” and copy the authentication token."
+  },
+  "tokenLabel": {
+    "message": "Authentication token"
+  },
+  "portLabel": {
+    "message": "Port"
+  },
+  "connect": {
+    "message": "Connect"
+  },
+  "copyTitle": {
+    "message": "Copy your session on $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "Donut gets the cookies and the saved data of this site. You stay signed in here."
+  },
+  "profileLabel": {
+    "message": "Profile"
+  },
+  "newProfile": {
+    "message": "New profile: $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$ (open)",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "Copy session"
+  },
+  "working": {
+    "message": "Copying…"
+  },
+  "done": {
+    "message": "Copied to $PROFILE$. Cookies: $COOKIES$. Saved items: $ITEMS$.",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "The site can ask you to sign in again, because the profile looks like another computer."
+  },
+  "openProfile": {
+    "message": "Open in Donut"
+  },
+  "changeConnection": {
+    "message": "Change connection"
+  },
+  "noSite": {
+    "message": "Open a website first, then click this button again."
+  },
+  "problemClosed": {
+    "message": "Donut Browser does not answer. Open it and check that Integrations, Local API is on."
+  },
+  "problemToken": {
+    "message": "The token is wrong. Copy it again from Donut Browser."
+  },
+  "problemTerms": {
+    "message": "Open Donut Browser and accept the Wayfern terms first."
+  },
+  "problemOpen": {
+    "message": "The profile is open or protected by a password. Close its window in Donut, then try again."
+  },
+  "problemEmpty": {
+    "message": "This site has saved nothing in this browser yet. Sign in first."
+  },
+  "problemGone": {
+    "message": "This profile is gone. Open this window again and choose another one."
+  },
+  "problemPlan": {
+    "message": "To open a profile from here, you need Pro, Team or Enterprise. Open it in Donut yourself."
+  },
+  "problemRefused": {
+    "message": "Donut could not take this session."
+  },
+  "problemOther": {
+    "message": "That did not work. Try again."
+  }
+}

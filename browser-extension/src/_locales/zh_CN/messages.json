@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "复制会话到 Donut Browser"
+  },
+  "description": {
+    "message": "把你在网站上的会话，连同 Cookie 和已保存的数据，复制到本机的 Donut Browser 配置文件。"
+  },
+  "connectTitle": {
+    "message": "连接 Donut Browser"
+  },
+  "connectHow": {
+    "message": "在 Donut Browser 中依次打开“集成”和“本地 API”。打开“启用本地 API 服务器”，然后复制认证令牌。"
+  },
+  "tokenLabel": {
+    "message": "认证令牌"
+  },
+  "portLabel": {
+    "message": "端口"
+  },
+  "connect": {
+    "message": "连接"
+  },
+  "copyTitle": {
+    "message": "复制你在 $SITE$ 的会话",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "Donut 会收到这个网站的 Cookie 和已保存的数据。你在这里仍保持登录。"
+  },
+  "profileLabel": {
+    "message": "配置文件"
+  },
+  "newProfile": {
+    "message": "新配置文件：$SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$（已打开）",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "复制会话"
+  },
+  "working": {
+    "message": "正在复制…"
+  },
+  "done": {
+    "message": "已复制到 $PROFILE$。Cookie：$COOKIES$。已保存的数据：$ITEMS$。",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "配置文件看起来像另一台电脑，所以网站可能要求你重新登录。"
+  },
+  "openProfile": {
+    "message": "在 Donut 中打开"
+  },
+  "changeConnection": {
+    "message": "更改连接"
+  },
+  "noSite": {
+    "message": "请先打开一个网站，再点击这个按钮。"
+  },
+  "problemClosed": {
+    "message": "Donut Browser 没有响应。请打开它，并确认“集成”中的“本地 API”已开启。"
+  },
+  "problemToken": {
+    "message": "令牌不正确。请从 Donut Browser 重新复制。"
+  },
+  "problemTerms": {
+    "message": "请先打开 Donut Browser 并接受 Wayfern 条款。"
+  },
+  "problemOpen": {
+    "message": "这个配置文件已打开，或者受密码保护。请在 Donut 中关闭它的窗口，然后重试。"
+  },
+  "problemEmpty": {
+    "message": "这个网站还没有在此浏览器中保存任何内容。请先登录。"
+  },
+  "problemGone": {
+    "message": "这个配置文件已不存在。请重新打开此窗口并选择另一个。"
+  },
+  "problemPlan": {
+    "message": "要从这里打开配置文件，需要 Pro、Team 或 Enterprise。请在 Donut 中自行打开。"
+  },
+  "problemRefused": {
+    "message": "Donut 无法接收这个会话。"
+  },
+  "problemOther": {
+    "message": "没有成功，请重试。"
+  }
+}

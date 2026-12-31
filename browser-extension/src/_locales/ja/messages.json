@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "セッションをDonut Browserへコピー"
+  },
+  "description": {
+    "message": "サイトのセッションを、Cookieと保存データごと、このパソコンのDonut Browserプロファイルへコピーします。"
+  },
+  "connectTitle": {
+    "message": "Donut Browserに接続"
+  },
+  "connectHow": {
+    "message": "Donut Browserで「連携」、「ローカル API」の順に開きます。「ローカル API サーバーを有効にする」をオンにして、認証トークンをコピーします。"
+  },
+  "tokenLabel": {
+    "message": "認証トークン"
+  },
+  "portLabel": {
+    "message": "ポート"
+  },
+  "connect": {
+    "message": "接続"
+  },
+  "copyTitle": {
+    "message": "$SITE$のセッションをコピー",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "このサイトのCookieと保存データがDonutに渡ります。ここではログインしたままです。"
+  },
+  "profileLabel": {
+    "message": "プロファイル"
+  },
+  "newProfile": {
+    "message": "新しいプロファイル：$SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$（使用中）",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "セッションをコピー"
+  },
+  "working": {
+    "message": "コピーしています…"
+  },
+  "done": {
+    "message": "$PROFILE$にコピーしました。Cookie：$COOKIES$、保存データ：$ITEMS$。",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "プロファイルは別のパソコンに見えるため、サイトがもう一度ログインを求めることがあります。"
+  },
+  "openProfile": {
+    "message": "Donutで開く"
+  },
+  "changeConnection": {
+    "message": "接続を変更"
+  },
+  "noSite": {
+    "message": "先にウェブサイトを開いてから、このボタンをもう一度押してください。"
+  },
+  "problemClosed": {
+    "message": "Donut Browserが応答しません。起動して、「連携」の「ローカル API」がオンか確認してください。"
+  },
+  "problemToken": {
+    "message": "トークンが違います。Donut Browserからもう一度コピーしてください。"
+  },
+  "problemTerms": {
+    "message": "先にDonut Browserを開いて、Wayfernの利用規約に同意してください。"
+  },
+  "problemOpen": {
+    "message": "プロファイルが開いているか、パスワードで保護されています。Donutでウィンドウを閉じてから、もう一度試してください。"
+  },
+  "problemEmpty": {
+    "message": "このサイトは、このブラウザにまだ何も保存していません。先にログインしてください。"
+  },
+  "problemGone": {
+    "message": "このプロファイルはもうありません。このウィンドウを開き直して、別のものを選んでください。"
+  },
+  "problemPlan": {
+    "message": "ここからプロファイルを開くにはPro、Team、Enterpriseのいずれかが必要です。Donutで直接開いてください。"
+  },
+  "problemRefused": {
+    "message": "Donutはこのセッションを受け取れませんでした。"
+  },
+  "problemOther": {
+    "message": "うまくいきませんでした。もう一度試してください。"
+  }
+}

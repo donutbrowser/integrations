@@ -7,6 +7,7 @@ to its accounts.
 | Folder | What it does |
 | --- | --- |
 | [`n8n/`](n8n) | n8n nodes: launch profiles, give them tasks, and start a workflow when a routine ends |
+| [`browser-extension/`](browser-extension) | Firefox and Chromium extension: copy your session on a site into a profile |
 
 The packages use the [local API](https://donutbrowser.com/docs/authentication/) of the app on your
 computer. They send no data to anyone else.

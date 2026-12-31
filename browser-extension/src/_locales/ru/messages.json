@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "Копировать сессию в Donut Browser"
+  },
+  "description": {
+    "message": "Копирует вашу сессию на сайте вместе с cookie и сохранёнными данными в профиль Donut Browser на этом компьютере."
+  },
+  "connectTitle": {
+    "message": "Подключение к Donut Browser"
+  },
+  "connectHow": {
+    "message": "В Donut Browser откройте «Интеграции», затем «Локальный API». Включите «Включить локальный сервер API» и скопируйте токен аутентификации."
+  },
+  "tokenLabel": {
+    "message": "Токен аутентификации"
+  },
+  "portLabel": {
+    "message": "Порт"
+  },
+  "connect": {
+    "message": "Подключить"
+  },
+  "copyTitle": {
+    "message": "Копировать сессию на $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "Donut получит cookie и сохранённые данные этого сайта. Здесь вы останетесь в аккаунте."
+  },
+  "profileLabel": {
+    "message": "Профиль"
+  },
+  "newProfile": {
+    "message": "Новый профиль: $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$ (открыт)",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "Копировать сессию"
+  },
+  "working": {
+    "message": "Копирование…"
+  },
+  "done": {
+    "message": "Скопировано в $PROFILE$. Cookie: $COOKIES$. Сохранённые данные: $ITEMS$.",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "Сайт может попросить войти ещё раз, потому что профиль выглядит как другой компьютер."
+  },
+  "openProfile": {
+    "message": "Открыть в Donut"
+  },
+  "changeConnection": {
+    "message": "Изменить подключение"
+  },
+  "noSite": {
+    "message": "Сначала откройте сайт, затем нажмите эту кнопку ещё раз."
+  },
+  "problemClosed": {
+    "message": "Donut Browser не отвечает. Откройте его и проверьте, что в «Интеграциях» включён «Локальный API»."
+  },
+  "problemToken": {
+    "message": "Неверный токен. Скопируйте его из Donut Browser ещё раз."
+  },
+  "problemTerms": {
+    "message": "Сначала откройте Donut Browser и примите условия Wayfern."
+  },
+  "problemOpen": {
+    "message": "Профиль открыт или защищён паролем. Закройте его окно в Donut и попробуйте ещё раз."
+  },
+  "problemEmpty": {
+    "message": "Этот сайт пока ничего не сохранил в этом браузере. Сначала войдите в аккаунт."
+  },
+  "problemGone": {
+    "message": "Этого профиля больше нет. Откройте это окно ещё раз и выберите другой."
+  },
+  "problemPlan": {
+    "message": "Чтобы открыть профиль отсюда, нужен Pro, Team или Enterprise. Откройте его в Donut сами."
+  },
+  "problemRefused": {
+    "message": "Donut не смог принять эту сессию."
+  },
+  "problemOther": {
+    "message": "Не получилось. Попробуйте ещё раз."
+  }
+}

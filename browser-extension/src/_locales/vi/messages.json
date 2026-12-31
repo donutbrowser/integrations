@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "Sao chép phiên sang Donut Browser"
+  },
+  "description": {
+    "message": "Sao chép phiên của bạn trên một trang, gồm cookie và dữ liệu đã lưu, vào hồ sơ Donut Browser trên máy này."
+  },
+  "connectTitle": {
+    "message": "Kết nối với Donut Browser"
+  },
+  "connectHow": {
+    "message": "Trong Donut Browser, mở Tích hợp rồi API cục bộ. Bật “Bật máy chủ API cục bộ” và sao chép token xác thực."
+  },
+  "tokenLabel": {
+    "message": "Token xác thực"
+  },
+  "portLabel": {
+    "message": "Cổng"
+  },
+  "connect": {
+    "message": "Kết nối"
+  },
+  "copyTitle": {
+    "message": "Sao chép phiên trên $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "Donut nhận cookie và dữ liệu đã lưu của trang này. Ở đây bạn vẫn đăng nhập."
+  },
+  "profileLabel": {
+    "message": "Hồ sơ"
+  },
+  "newProfile": {
+    "message": "Hồ sơ mới: $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$ (đang mở)",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "Sao chép phiên"
+  },
+  "working": {
+    "message": "Đang sao chép…"
+  },
+  "done": {
+    "message": "Đã sao chép vào $PROFILE$. Cookie: $COOKIES$. Dữ liệu đã lưu: $ITEMS$.",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "Trang có thể yêu cầu bạn đăng nhập lại, vì hồ sơ trông như một máy tính khác."
+  },
+  "openProfile": {
+    "message": "Mở trong Donut"
+  },
+  "changeConnection": {
+    "message": "Đổi kết nối"
+  },
+  "noSite": {
+    "message": "Hãy mở một trang web trước, rồi nhấp lại nút này."
+  },
+  "problemClosed": {
+    "message": "Donut Browser không trả lời. Hãy mở ứng dụng và kiểm tra API cục bộ trong Tích hợp đã bật."
+  },
+  "problemToken": {
+    "message": "Token không đúng. Hãy sao chép lại từ Donut Browser."
+  },
+  "problemTerms": {
+    "message": "Trước tiên hãy mở Donut Browser và chấp nhận điều khoản của Wayfern."
+  },
+  "problemOpen": {
+    "message": "Hồ sơ đang mở hoặc có mật khẩu bảo vệ. Hãy đóng cửa sổ của nó trong Donut rồi thử lại."
+  },
+  "problemEmpty": {
+    "message": "Trang này chưa lưu gì trong trình duyệt này. Hãy đăng nhập trước."
+  },
+  "problemGone": {
+    "message": "Hồ sơ này không còn nữa. Hãy mở lại cửa sổ này và chọn hồ sơ khác."
+  },
+  "problemPlan": {
+    "message": "Để mở hồ sơ từ đây, bạn cần Pro, Team hoặc Enterprise. Hãy tự mở nó trong Donut."
+  },
+  "problemRefused": {
+    "message": "Donut không nhận được phiên này."
+  },
+  "problemOther": {
+    "message": "Không thành công. Hãy thử lại."
+  }
+}

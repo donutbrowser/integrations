@@ -1,0 +1,118 @@
+{
+  "name": {
+    "message": "Copier la session vers Donut Browser"
+  },
+  "description": {
+    "message": "Copiez votre session sur un site, avec ses cookies et ses données, dans un profil Donut Browser sur cet ordinateur."
+  },
+  "connectTitle": {
+    "message": "Se connecter à Donut Browser"
+  },
+  "connectHow": {
+    "message": "Dans Donut Browser, ouvrez Intégrations, puis API locale. Activez « Activer le serveur API local » et copiez le jeton d’authentification."
+  },
+  "tokenLabel": {
+    "message": "Jeton d’authentification"
+  },
+  "portLabel": {
+    "message": "Port"
+  },
+  "connect": {
+    "message": "Connecter"
+  },
+  "copyTitle": {
+    "message": "Copier votre session sur $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "copyHow": {
+    "message": "Donut reçoit les cookies et les données enregistrées de ce site. Vous restez connecté ici."
+  },
+  "profileLabel": {
+    "message": "Profil"
+  },
+  "newProfile": {
+    "message": "Nouveau profil : $SITE$",
+    "placeholders": {
+      "site": {
+        "content": "$1",
+        "example": "example.com"
+      }
+    }
+  },
+  "profileOpen": {
+    "message": "$PROFILE$ (ouvert)",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      }
+    }
+  },
+  "copy": {
+    "message": "Copier la session"
+  },
+  "working": {
+    "message": "Copie en cours…"
+  },
+  "done": {
+    "message": "Copié dans $PROFILE$. Cookies : $COOKIES$. Données enregistrées : $ITEMS$.",
+    "placeholders": {
+      "profile": {
+        "content": "$1",
+        "example": "Shop Berlin"
+      },
+      "cookies": {
+        "content": "$2",
+        "example": "23"
+      },
+      "items": {
+        "content": "$3",
+        "example": "4"
+      }
+    }
+  },
+  "signInAgain": {
+    "message": "Le site peut vous demander de vous reconnecter, car le profil ressemble à un autre ordinateur."
+  },
+  "openProfile": {
+    "message": "Ouvrir dans Donut"
+  },
+  "changeConnection": {
+    "message": "Changer la connexion"
+  },
+  "noSite": {
+    "message": "Ouvrez d’abord un site web, puis cliquez de nouveau sur ce bouton."
+  },
+  "problemClosed": {
+    "message": "Donut Browser ne répond pas. Ouvrez-le et vérifiez que Intégrations, API locale est activé."
+  },
+  "problemToken": {
+    "message": "Le jeton est incorrect. Copiez-le de nouveau depuis Donut Browser."
+  },
+  "problemTerms": {
+    "message": "Ouvrez Donut Browser et acceptez d’abord les conditions de Wayfern."
+  },
+  "problemOpen": {
+    "message": "Le profil est ouvert ou protégé par un mot de passe. Fermez sa fenêtre dans Donut, puis réessayez."
+  },
+  "problemEmpty": {
+    "message": "Ce site n’a encore rien enregistré dans ce navigateur. Connectez-vous d’abord."
+  },
+  "problemGone": {
+    "message": "Ce profil n’existe plus. Rouvrez cette fenêtre et choisissez-en un autre."
+  },
+  "problemPlan": {
+    "message": "Pour ouvrir un profil d’ici, il faut Pro, Team ou Enterprise. Ouvrez-le vous-même dans Donut."
+  },
+  "problemRefused": {
+    "message": "Donut n’a pas pu recevoir cette session."
+  },
+  "problemOther": {
+    "message": "Cela n’a pas fonctionné. Réessayez."
+  }
+}
