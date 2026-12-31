@@ -1,5 +1,5 @@
-# Publishes each npm package whose version is not on npm yet: raise the version in its package.json
-# and push. npm trusts this workflow file (trusted publishing), so there is no token to renew. When
+# Publishes each npm package whose version is not on npm yet, and makes a release of the browser
+# extension when its version has none: raise the version in the package.json and push. npm trusts this workflow file (trusted publishing), so there is no token to renew. When
 # the file gets another name, change the trusted publisher of each package on npmjs.com too.
 name: publish
 
@@ -58,3 +58,49 @@ jobs:
         run: npm run release
         env:
           NPM_CONFIG_PROVENANCE: "true"
+
+  browser-extension:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: browser-extension
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - id: version
+        name: Compare with the releases
+        run: |
+          version=$(node -p 'require("./package.json").version')
+          echo "tag=browser-extension-v$version" >> "$GITHUB_OUTPUT"
+          if gh release view "browser-extension-v$version" >/dev/null 2>&1; then
+            echo "Version $version has a release."
+          else
+            echo "new=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.version.outputs.new
+        run: npm ci
+      - if: steps.version.outputs.new
+        run: npx playwright install --with-deps chromium
+      - if: steps.version.outputs.new
+        run: npm test
+      - if: steps.version.outputs.new
+        run: >
+          gh release create "$TAG" dist/copy-session-to-donut-browser-chromium.zip
+          --target "$GITHUB_SHA"
+          --title "Copy Session to Donut Browser ${TAG#browser-extension-v}"
+          --notes "$NOTES"
+        env:
+          TAG: ${{ steps.version.outputs.tag }}
+          NOTES: >-
+            For Chrome, Edge, Brave and other Chromium browsers. The [README](https://github.com/donutbrowser/integrations/tree/main/browser-extension#install)
+            tells you how to install it.

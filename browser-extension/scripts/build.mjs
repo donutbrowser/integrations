@@ -37,7 +37,7 @@ for (const [name, own] of Object.entries(PACKAGES)) {
   await cp(`${root}src`, folder, { recursive: true, filter: (path) => !/\.d\.ts$|\.DS_Store$/.test(path) });
   await cp(`${root}LICENSE`, `${folder}/LICENSE`);
   await writeFile(`${folder}/manifest.json`, `${JSON.stringify({ ...manifest, ...own }, null, 2)}\n`);
-  const zip = `${root}dist/copy-session-to-donut-browser-${name}-${version}.zip`;
+  const zip = `${root}dist/copy-session-to-donut-browser-${name}.zip`;
   execFileSync("zip", ["-q", "-r", "-X", zip, "."], { cwd: folder });
   console.log(zip);
 }

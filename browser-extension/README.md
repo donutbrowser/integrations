@@ -27,13 +27,13 @@ computer.
 
 ## Install
 
-Download the file for your browser from the
-[releases](https://github.com/donutbrowser/integrations/releases).
-
-- Chrome, Edge, Brave and other Chromium browsers, from version 125: unpack
-  `copy-session-to-donut-browser-chromium-<version>.zip` into a folder that stays there. Open
-  `chrome://extensions`, turn on **Developer mode**, click **Load unpacked** and choose the folder.
-- Firefox, from version 142: open the `.xpi` file in Firefox.
+- Chrome, Edge, Brave and other Chromium browsers, from version 125: download
+  [copy-session-to-donut-browser-chromium.zip](https://github.com/donutbrowser/integrations/releases/latest/download/copy-session-to-donut-browser-chromium.zip)
+  and unpack it into a folder that stays there. Open `chrome://extensions`, turn on **Developer mode**, click
+  **Load unpacked** and choose the folder. To update, replace the files in the folder and click the reload
+  button of the extension.
+- Firefox, from version 142: build it as below, open `about:debugging`, click **This Firefox**, then **Load
+  Temporary Add-on**, and choose `dist/firefox/manifest.json`. Firefox removes it when it closes.
 
 ## Permissions
 
