@@ -1,6 +1,6 @@
 {
   "name": "n8n-nodes-donutbrowser",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "n8n nodes for Donut Browser, an open source anti-detect browser: launch profiles that are signed in to your sites, give them tasks, and start a workflow when a routine ends",
   "license": "MIT",
   "homepage": "https://donutbrowser.com/integrations/n8n/",
