@@ -1,6 +1,6 @@
 {
   "name": "donutbrowser-session-copy",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "private": true,
   "description": "Browser extension that copies the session of the site you are on into a Donut Browser profile",
   "license": "MIT",

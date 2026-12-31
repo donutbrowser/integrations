@@ -88,6 +88,11 @@ button {
   font: inherit;
 }
 
+/* Moves the arrow in from the edge. */
+select {
+  border-right: 10px solid transparent;
+}
+
 button {
   cursor: pointer;
   background: var(--ink);
