@@ -2,7 +2,7 @@
 
 A browser extension for Firefox, Chrome, Edge and other Chromium browsers. It copies your session on the
 site you are on into a profile of [Donut Browser](https://donutbrowser.com), an open source anti-detect
-browser for macOS, Windows and Linux. You stay signed in, so you do not sign in again in Donut.
+browser for macOS, Windows and Linux. You are then signed in there too.
 
 ## Use it
 
